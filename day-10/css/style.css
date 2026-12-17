@@ -1,0 +1,50 @@
+body {
+  background-color: #053512;
+  font-family: Arial, sans-serif;
+}
+
+h1, h2, h3 {
+  color: #f3b50c;
+}
+
+p {
+  color: #f12005;
+  line-height: 1.6;
+}
+
+a {
+  color: #0851f0;
+}
+
+nav a {
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.card {
+  background-color: rgb(21, 7, 7);
+  padding: 20px;
+}
+
+#main-title {
+  text-transform: uppercase;
+}
+
+
+.font {
+  color: #0554f1;
+}
+
+ol {
+  color: #eff5f5;
+}
+
+thead {
+  background-color: #f3b50c;
+  color: #053512;
+}
+
+tbody {
+  background-color: #15eaf1;
+  color: #053512;
+}
