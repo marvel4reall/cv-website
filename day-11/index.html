@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 11 - Cascade and Specificity</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="box">
+    <h1 id="title" class="heading">Who wins?</h1>
+    <p>This heading has a specific ID rule.</p>
+    <h2 id="title" class="heading" style="color: orange;">Who wins?</h2>
+    <p>This heading has an inline style rule that overrides the CSS rules.</p>
+    <h3 class="card">Who wins</h3>
+    <p>This heading has a class rule.</p>
+  </div>
+
+</body>
+</html>

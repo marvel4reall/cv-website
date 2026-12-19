@@ -1,0 +1,25 @@
+body {
+  color: darkslateblue;
+  font-family: Arial, sans-serif;
+  border: 8px solid rgb(44, 0, 98);
+}
+
+#title {
+  color: rgb(244, 10, 10);
+}
+
+.heading {
+  color: green;
+}
+
+.card {
+  color: blue;
+}
+
+h1, h2, h3 {
+  color: rgb(230, 15, 133);
+}
+
+
+
+
