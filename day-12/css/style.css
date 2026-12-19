@@ -1,3 +1,6 @@
+* {
+  box-sizing: border-box;
+}
 
 :root {
   --main: #1758b7;              /* hex */
@@ -48,6 +51,8 @@ a {
 section {
   background-color: var(--white);
   background-image: linear-gradient(135deg, #0cce60, #4892f4, #6d1d0f, #0cce60, #2c031d, #4892f4);
+  padding: 24px;
+  margin: 24px auto;
 }
 
 header {
@@ -67,3 +72,5 @@ header p {
 #blue {
   background-color:#0549a3;
 }
+
+

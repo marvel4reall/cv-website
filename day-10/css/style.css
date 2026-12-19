@@ -1,3 +1,7 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
   background-color: #053512;
   font-family: Arial, sans-serif;
@@ -30,7 +34,6 @@ nav a {
   text-transform: uppercase;
 }
 
-
 .font {
   color: #0554f1;
 }
@@ -47,4 +50,9 @@ thead {
 tbody {
   background-color: #15eaf1;
   color: #053512;
+}
+
+section {
+  padding: 24px;
+  margin: 24px auto;
 }
