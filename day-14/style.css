@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+section {
+  min-height: 10vh;
+  padding: 40px 24px;
+}
+
+#about { background-color: #062ba8; }
+#skills { background-color: #140582; }
+#contact { background-color: #120444; }
+
+.practice-box {
+  position: relative;
+  top: 20px;
+  left: 30px;
+  width: 160px;
+  padding: 16px;
+  background-color: #0b2a6b;
+  color: white;
+}
+
+.card {
+  position: relative;
+  background-color: white;
+  padding: 24px;
+  border-radius: 12px;
+  max-width: 400px;
+  margin-top: 60px;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: red;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #eef2f7;
+}
+
+.card {
+  width: 320px;
+  margin: 40px auto;
+  padding: 24px;
+  border: 1px solid #c5d0e3;
+  border-radius: 12px;
+  background-color: rgba(2, 250, 47, 0.616);
+  text-align: center;
+  color: #000102;
+}
+
+.card img {
+  display: block;
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  max-width: 100%;
+  margin: 0px auto;
+  border-radius: 50%;
+}
+
+.links a {
+  display: inline-block;
+  padding: 8px 14px;
+  margin: 4px;
+  background-color: #eb2525;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.form th, .form td {
+  color: #eef2f7;
+}
+
+.message {
+  color: #f9fbfb;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #0b2a6b;
+  padding: 16px 24px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-right: 20px;
+  font-weight: bold;
+}
+
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #6b0b0b;
+  color: white;
+  text-decoration: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 48px;
+  font-size: 22px;
+  z-index: 100;
+}
+
+.box-a {
+  position: relative;
+  width: 180px;
+  height: 180px;
+  padding: 16px;
+  background-color: #8b0b0b;
+  color: white;
+  margin-top: 40px;
+}
+
+.box-b {
+  position: relative;
+  top: -120px;
+  left: 100px;
+  width: 180px;
+  height: 180px;
+  padding: 16px;
+  background-color: orange;
+  color: white;
+}
+
+.box-c {
+  position: relative;
+  width: 180px;
+  height: 180px;
+  padding: 16px;
+  background-color: #020008;
+  color: white;
+  margin-top: 40px;
+  top: -400px;
+  left: 280px;
+}
+
+.box-d {
+  position: relative;
+  top: -520px;
+  left: 380px;
+  width: 180px;
+  height: 180px;
+  padding: 16px;
+  background-color: rgb(8, 241, 32);
+  color: white;
+}

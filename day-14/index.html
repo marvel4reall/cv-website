@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Day 14 - Positioning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <nav class="navbar">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+
+  <section id="about">
+    <h1>About</h1>
+    <p>This is the first section. Scroll down.</p>
+    <div class="practice-box">Relative box</div>
+    <div class="card">
+  <span class="badge">NEW</span>
+  <h2>My Card</h2>
+  <p>The red badge should sit in the top-right corner of this card.</p>
+  
+    <img src="/day-13/profile.jpg" alt="My profile photo" width="200" height="200">
+    <h2>Marvellous Chukwudi</h2>
+    <p>I am learning web development. This is my profile card built with the CSS box model, and positioning.</p>
+
+    <div class="links">
+      <a href="https://github.com/marvel4reall" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://linkedin.com/in/marvel4reall" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="mailto:marvellouschibuzor4real@gmail.com">Email</a>
+    </div>
+  </div>
+
+</div>
+  </section>
+
+  <section id="skills" class="form">
+    <h1>Skills</h1>
+    <p>This is the second section. Keep scrolling.</p>
+
+    <div class="box-a">Box A</div>
+  <div class="box-b">Box B</div>
+  <div class="box-c">Box C</div>
+  <div class="box-d">Box D</div>
+  
+    <h2>Academic & Work History</h2>
+      <table border="1">
+        <thead>
+          <tr>
+            <th scope="col">Year</th>
+            <th scope="col">Role / Degree</th>
+            <th scope="col">Institution / Company</th>
+            <th scope="col">Highlights</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2026 Present</td>
+            <td>Junior Web Developer</td>
+            <td>Ts Academy</td>
+            <td>Built responsive web pages and maintained semantic HTML structures.</td>
+          </tr>
+          <tr>
+            <td>2025 - 2026</td>
+            <td>Diploma in Digital & Computer Fundamentals</td>
+            <td>Complete Computer Technology</td>
+            <td>Confident navigating operating systems, managing files and folders, and using productivity tools efficiently.</td>
+          </tr>
+        </tbody>
+      </table>
+  </section>
+
+  <section id="contact" class="message">
+    <h1>Contact</h1>
+    <p>This is the last section.</p>
+    <h2>Send a Message</h2>
+      <form action="#" method="post">
+        <div>
+          <label for="name">Your Name:</label><br>
+          <input type="text" id="name" name="name" required placeholder="John Doe">
+        <br>
+  
+          <label for="email">Your Email:</label><br>
+          <input type="email" id="email" name="email" required placeholder="johndoe@example.com">
+        <br>
+        
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="5" cols="35" required placeholder="Your message here..."></textarea>
+        <br>
+         
+         <fieldset>
+            <legend>Reason for Contact</legend>
+                <select name="reason" id="reason" optional>
+                <option value="select">Select</option>
+                <option value="job">Jobs</option>
+                <option value="idea">Project Idea</option>
+                <option value="other">Other</option>
+                <option value="preferNotToSay">Prefer not to say</option>
+              </select>
+          </fieldset>
+       
+              <button type="submit">Send Message</button>
+      </form>
+  </section>
+
+   <a href="#top" class="back-to-top">up</a>
+  
+  </main>
+  <footer>
+    <p>&copy; 2026 Marvellous Chukwudi. All rights reserved.</p>
+  </footer>
+
+</body id="down">
+</html>
