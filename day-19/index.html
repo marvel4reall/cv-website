@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marvell's Food Spot</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    
+  
+ <header class="site-header">
+    <nav class="navbar">
+      <a href="#home" class="logo">
+        <span class="logo-script">Marvell's</span>
+        <span class="logo-sub">FOOD SPOT</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+   <section id="home" class="hero">
+      <div class="hero-text">
+        <h1>Welcome to Marvell's Food Spot</h1>
+        <p>Real Nigerian flavour, made fresh every day.</p>
+        <a href="#menu" class="btn">See Our Menu</a>
+      </div>
+    </section>
+
+    <section id="menu" class="section">
+      <h2>Our Menu</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Jollof &amp; Rice Dishes</h3>
+          <p>Party jollof, fried rice and coconut rice, served with chicken or beef.</p>
+          <p class="price">From ₦2,500</p>
+          <img width="392" height="350" src="images/photo1.jpg" alt="Plate of jollof rice with chicken">
+        </article>
+          
+        <article class="card">
+          <h3>Grills &amp; Suya</h3>
+          <p>Beef suya, chicken suya and grilled fish with our special pepper mix.</p>
+          <p class="price">From ₦1,500</p>
+          <img width="392" height="350" src="images/photo2.jpg" alt="Beef suya on a grill">
+
+        </article>
+        <article class="card">
+          <h3>Soups &amp; Swallow</h3>
+          <p>Egusi, ogbono and bitter leaf soup with eba, fufu or pounded yam.</p>
+          <p class="price">From ₦3,000</p>
+          <img width="392" height="350" src="images/photo6.jpg" alt="A bowl of Nigerian soup">
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <h2>Gallery</h2>
+      <div class="gallery">
+        <figure class="gallery-item">
+            <img width="400" height="350" src="images/photo1.jpg" alt="Plate of fried rice with chicken and vegies">
+            <figcaption>A Plate of Jollof rice, vegies with chicken ₦4,500 <button class="order-btn">Place Order</button></figcaption>
+          </figure>
+
+        <figure class="gallery-item">
+            <img width="400" height="350" src="images/photo2.jpg" alt="Beef suya on a grill">
+            <figcaption>A Stick of Grilled Beef Suya ₦1,500 <button class="order-btn">Place Order</button></figcaption>
+          </figure>
+        
+        <figure class="gallery-item">
+            <img width="400" height="350" src="images/photo3.jpg" alt="Bowl of egusi soup">
+            <figcaption>A bowl of Egusi and 2 Fufu ₦3,500 <button class="order-btn">Place Order</button></figcaption>
+          </figure>
+
+        <figure class="gallery-item">
+            <img width="400" height="350" src="images/photo4.jpg" alt="Grilled meat and fries">
+            <figcaption>Steak and Fries  ₦3,000 <button class="order-btn">Place Order</button></figcaption>
+          </figure>
+
+        <figure class="gallery-item">
+        <img width="400" height="350" src="images/photo5.jpg" alt="Fried rice with chicken">
+        <figcaption>Plate of Fried rice, vegies with chicken ₦5,000 <button class="order-btn">Place Order</button></figcaption>
+        </figure>
+        
+        <figure class="gallery-item">
+        <img width="400" height="350" src="images/photo6.jpg" alt=" Amala, Ewedu and Stew">
+        <figcaption> Amala, Ewedu and Stew ₦3,500 <button class="order-btn">Place Order</button></figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img width="400" height="350" src="images/photo8.jpg" alt="slice of shawarma">
+          <figcaption>Chicken Shawarma ₦5,000 <button class="order-btn">Place Order</button></figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img width="400" height="350" src="images/photo9.jpg" alt="Grilled Fish">
+          <figcaption>Grilled Fish ₦6,000 <button class="order-btn">Place Order</button></figcaption>
+        </figure>
+
+        <figure class="gallery-item">
+          <img width="400" height="350" src="images/photo7.jpg" alt="A platter of snack">
+          <figcaption>Small Chops with chicken ₦8,500 <button class="order-btn">Place Order</button></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact Us</h2>
+      <form class="contact-form">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+        <p><button type="submit" class="btn">Send Message</button></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Marvell's Food Spot - Open Mon to Sat, 9am to 9pm</p>
+    <p>&copy; 2026 Marvell's Food Spot. All rights reserved.</p>
+  </footer>
+
+   <a href="https://wa.me/2349054138220" class="whatsapp-btn" target="_blank" aria-label="Chat on WhatsApp"> <img src="images/wt-logo.png" alt=""></a>     
+</body>
+</html>
