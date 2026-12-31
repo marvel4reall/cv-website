@@ -1,0 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  transition: background-color 4.4s;
+}
+
+.highlight {
+  background-color:  #0a0362;
+  padding: 10px;    
+}
+
+.big-text {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+button {
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+img {
+     object-fit: cover;
+      display: flex;
+}
